@@ -109,7 +109,8 @@ Output:
 <img width="1917" height="1025" alt="Screenshot 2026-11-21 161649" src="https://github.com/user-attachments/assets/e3fb5aee-ba98-49ae-aedd-eced5a04416e" />
 
 
-<img width="1917" height="1016" alt="image" src="https://github.com/user-attachments/assets/bfa052aa-a431-4dc8-a44f-01189bdd989c" />
+UU<img width="1916" height="1020" alt="image" src="https://github.com/user-attachments/assets/e302fb6c-67cc-4321-8413-963934e9bcb1" />
+
 
 
 ## RESULT: 
